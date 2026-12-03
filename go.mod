@@ -4,7 +4,7 @@ go 1.25.0
 
 require (
 	github.com/c-bata/go-prompt v0.2.6
-	github.com/charmbracelet/lipgloss v1.1.0
+	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/go-sql-driver/mysql v1.11.0
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/viper v1.21.0
